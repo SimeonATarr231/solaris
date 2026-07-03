@@ -9,7 +9,7 @@ project.
 
 ## Live Demo
 
-[View Live](https://simeonatarr231.github.io/solaris)
+[View Live](https://simeonatarr231.github.io/solaris/)
 
 ---
 
